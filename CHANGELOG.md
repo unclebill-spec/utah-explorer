@@ -1,6 +1,10 @@
 # Utah Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-02
+- 06:19 ET: Listings refresh 2026-12-02: -1 sold, 3 price drops, 1 price rise (confirmed at source on realtor.com)
+- 06:19 ET: Listings refresh 2026-12-02: -1 sold, 3 price drops, 1 price rise (confirmed at source on realtor.com)
+
 ## 2026-11-30
 - 21:00 ET: Listings refresh r28: +0 new, -4 sold/off-market, 3 price drops, 3 price changes; bigland/cavefalls/perm refreshed (r28-2026-12-01)
 
