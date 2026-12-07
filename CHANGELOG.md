@@ -2,6 +2,7 @@
 
 Newest first. Times are ET.
 ## 2026-12-07
+- 16:39 ET: Restore 3 Utah big-land listings (Lucin 640 ac, Beryl 100 Railroad Frontage Rd 107 ac, Beryl 3688 W 4000 N 61 ac) dropped from the live map when Zillow detail pages 403'd during the weekly sweep r29; previous data kept (weekly sweep r29-2026-12-07)
 - 16:04 ET: Weekly sweep 2026-12-07: +0 new, -11 sold/off-market, 5 price drops, 5 price changes; perm RN jobs 255->259; bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r29-2026-12-07)
 
 ## 2026-12-02
