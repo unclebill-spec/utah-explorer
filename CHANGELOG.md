@@ -1,6 +1,9 @@
 # Utah Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-07
+- 16:04 ET: Weekly sweep 2026-12-07: +0 new, -11 sold/off-market, 5 price drops, 5 price changes; perm RN jobs 255->259; bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r29-2026-12-07)
+
 ## 2026-12-02
 - 06:19 ET: Listings refresh 2026-12-02: -1 sold, 3 price drops, 1 price rise (confirmed at source on realtor.com)
 - 06:19 ET: Listings refresh 2026-12-02: -1 sold, 3 price drops, 1 price rise (confirmed at source on realtor.com)
