@@ -1,6 +1,9 @@
 # Utah Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-15
+- 14:10 ET: Weekly sweep 2026-12-15: +0 new, -16 sold/off-market, 7 price drops, 7 price changes; perm RN jobs 261->268; bigland stale (source blocked, old data kept); cavefalls rechecked (weekly sweep r31-2026-12-15)
+
 ## 2026-12-08
 - 13:56 ET: Weekly sweep 2026-12-08: +0 new, -1 sold/off-market, 0 price drops, 0 price changes; perm RN jobs 259->261; bigland stale (source blocked, old data kept); cavefalls stale (source blocked, old data kept) (weekly sweep r30-2026-12-08)
 
