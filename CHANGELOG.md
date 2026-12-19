@@ -1,6 +1,9 @@
 # Utah Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-19
+- 17:09 ET: Webhook refresh 2026-12-19: removed sold 260 S 200 W, Richfield (285000); perm RN jobs 268 -> 279 (University of Utah Health 85 kept by 72h guard)
+
 ## 2026-12-15
 - 14:10 ET: Weekly sweep 2026-12-15: +0 new, -16 sold/off-market, 7 price drops, 7 price changes; perm RN jobs 261->268; bigland stale (source blocked, old data kept); cavefalls rechecked (weekly sweep r31-2026-12-15)
 
