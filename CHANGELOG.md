@@ -1,6 +1,9 @@
 # Utah Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-22
+- 23:21 ET: Utah: hide 2 duplicate Beryl big-land pins (Will approved Dec 10): removed ut-big-beryl-3688-w-4000-n-60 and ut-big-la-sal-ne-of-lund-1-2 from source bigland.json so rebuilds stop restoring them; kept ut-big-beryl-3688-w-4000-n and ut-big-beryl-ne-of-lund; perm RN jobs kept (279)
+
 ## 2026-12-19
 - 17:09 ET: Webhook refresh 2026-12-19: removed sold 260 S 200 W, Richfield (285000); perm RN jobs 268 -> 279 (University of Utah Health 85 kept by 72h guard)
 
