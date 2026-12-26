@@ -1,6 +1,9 @@
 # Utah Explorer — change log
 
 Newest first. Times are ET.
+## 2026-12-25
+- 20:31 ET: Webhook refresh 2026-12-25: removed sold 635 N Martin Rd, Helper (300000, Realtor MLS 2195049 sold 2026-12-08); perm RN jobs kept 279 (University of Utah Health source SSL failed, old jobs kept)
+
 ## 2026-12-22
 - 23:21 ET: Utah: hide 2 duplicate Beryl big-land pins (Will approved Dec 10): removed ut-big-beryl-3688-w-4000-n-60 and ut-big-la-sal-ne-of-lund-1-2 from source bigland.json so rebuilds stop restoring them; kept ut-big-beryl-3688-w-4000-n and ut-big-beryl-ne-of-lund; perm RN jobs kept (279)
 
